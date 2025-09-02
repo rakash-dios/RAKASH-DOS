@@ -1,0 +1,107 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  padding: 2rem;
+}
+
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-top: 1rem;
+  color: #38bdf8;
+}
+
+header p {
+  color: #94a3b8;
+}
+
+/* About Section */
+.about {
+  padding: 3rem 2rem;
+  max-width: 700px;
+  margin: auto;
+}
+
+.about h2 {
+  font-size: 2rem;
+  color: #38bdf8;
+  margin-bottom: 1rem;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #e2e8f0;
+}
+
+/* Skills */
+.skills {
+  padding: 3rem 2rem;
+  background: #1e293b;
+}
+
+.skills h2 {
+  font-size: 2rem;
+  color: #38bdf8;
+  margin-bottom: 2rem;
+}
+
+.skill-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.skill {
+  background: #0f172a;
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 120px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.skill i {
+  font-size: 2rem;
+  color: #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+.skill p {
+  color: #e2e8f0;
+  font-weight: bold;
+}
+
+.skill:hover {
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  background: #0f172a;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
